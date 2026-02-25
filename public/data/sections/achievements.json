@@ -1,0 +1,301 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Awards",
+                "title_short_nav": "Achievements",
+                "title_long_prefix": "Here are my",
+                "title_long": "Career {{Achievements}}"
+            },
+            "es": {
+                "title_short": "Logros",
+                "title_short_nav": "Logros",
+                "title_long_prefix": "Aquí están mis",
+                "title_long": "{{Logros}} Profesionales"
+            },
+            "fr": {
+                "title_short": "Réalis",
+                "title_short_nav": "Réalisations",
+                "title_long_prefix": "Voici",
+                "title_long": "Mes {{Réalisations}}"
+            },
+            "ko": {
+                "title_short": "경력 성과",
+                "title_short_nav": "경력 성과",
+                "title_long_prefix": "다음은",
+                "title_long": "{{경력 성과}}입니다"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleCards",
+            "locales": {
+                "en": {
+                    "title": "Certifications"
+                },
+                "es": {
+                    "title": "Certificaciones"
+                },
+                "fr": {
+                    "title": "Certifications"
+                },
+                "ko": {
+                    "title": "인증서"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-solid fa-industry",
+                    "faIconColors": {
+                        "bg": "#2E7D32",
+                        "fill": "#EEE"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 6
+                    },
+                    "link": {
+                        "href": "https://www.mapleleafcement.com/",
+                        "tooltipString": "see_certification"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Maple Leaf}} Cement Factory",
+                            "text": "MTO (Management Trainee Officer) Certificate"
+                        },
+                        "es": {
+                            "title": "{{Maple Leaf}} Cement Factory",
+                            "text": "Certificado MTO (Oficial Trainee de Gestión)"
+                        },
+                        "fr": {
+                            "title": "{{Maple Leaf}} Cement Factory",
+                            "text": "Certificat MTO (Officier Stagiaire en Gestion)"
+                        },
+                        "ko": {
+                            "title": "{{Maple Leaf}} Cement Factory",
+                            "text": "MTO (경영 연수생 책임자) 인증서"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": "",
+                    "faIcon": "fa-brands fa-node-js",
+                    "faIconColors": {
+                        "bg": "#764ABC",
+                        "fill": "#EEE"
+                    },
+                    "date": {
+                        "year": 2024,
+                        "month": 3
+                    },
+                    "link": {
+                        "href": "https://www.udemy.com/",
+                        "tooltipString": "see_certification"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Udemy}}",
+                            "text": "MERN Stack Development Course"
+                        },
+                        "es": {
+                            "title": "{{Udemy}}",
+                            "text": "Curso de Desarrollo MERN Stack"
+                        },
+                        "fr": {
+                            "title": "{{Udemy}}",
+                            "text": "Cours de Développement MERN Stack"
+                        },
+                        "ko": {
+                            "title": "{{Udemy}}",
+                            "text": "MERN 스택 개발 과정"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleThread",
+            "locales": {
+                "en": {
+                    "title": "Awards"
+                },
+                "es": {
+                    "title": "Premios"
+                },
+                "fr": {
+                    "title": "Récompenses"
+                },
+                "ko": {
+                    "title": "수상 내역"
+                }
+            },
+            "settings": {
+                "max_rows_collapse_threshold": 4,
+                "order_items_by": "date",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "date": {
+                        "year": 2023,
+                        "month": 6
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://www.mapleleafcement.com/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-industry"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{IT Internship}} – MTO Certificate",
+                            "province": "Mianwali",
+                            "country": "Pakistan",
+                            "institution": "Maple Leaf Cement Factory",
+                            "text": "Completed a 3-month internship as a Management Trainee Officer (MTO) in the IT Department at Maple Leaf Cement Factory, Mianwali. During this internship, I gained hands-on experience in enterprise-level database systems and tools. Key highlights include: ",
+                            "list": [
+                                "Worked extensively with SQL for database querying, data management, and reporting",
+                                "Gained practical experience with Oracle APEX for building internal web-based applications",
+                                "Collaborated with the IT team to support and maintain internal business systems",
+                                "Received an official MTO certificate upon successful completion of the internship"
+                            ]
+                        },
+                        "es": {
+                            "title": "{{Pasantía en TI}} – Certificado MTO",
+                            "province": "Mianwali",
+                            "country": "Pakistán",
+                            "institution": "Maple Leaf Cement Factory",
+                            "text": "Completé una pasantía de 3 meses como Oficial Trainee de Gestión (MTO) en el Departamento de TI de Maple Leaf Cement Factory, Mianwali. Durante esta pasantía, adquirí experiencia práctica en sistemas de bases de datos a nivel empresarial. Los aspectos destacados incluyen: ",
+                            "list": [
+                                "Trabajé extensamente con SQL para consultas de bases de datos, gestión de datos e informes",
+                                "Obtuve experiencia práctica con Oracle APEX para construir aplicaciones web internas",
+                                "Colaboré con el equipo de TI para apoyar y mantener los sistemas empresariales internos",
+                                "Recibí un certificado oficial de MTO al completar con éxito la pasantía"
+                            ]
+                        },
+                        "fr": {
+                            "title": "{{Stage en Informatique}} – Certificat MTO",
+                            "province": "Mianwali",
+                            "country": "Pakistan",
+                            "institution": "Maple Leaf Cement Factory",
+                            "text": "J'ai effectué un stage de 3 mois en tant qu'Officier Stagiaire en Gestion (MTO) au Département Informatique de Maple Leaf Cement Factory, Mianwali. Durant ce stage, j'ai acquis une expérience pratique des systèmes de bases de données au niveau entreprise. Les points clés comprennent : ",
+                            "list": [
+                                "Travail intensif avec SQL pour les requêtes de bases de données, la gestion des données et les rapports",
+                                "Expérience pratique avec Oracle APEX pour la création d'applications web internes",
+                                "Collaboration avec l'équipe informatique pour soutenir et maintenir les systèmes d'entreprise internes",
+                                "Obtention d'un certificat officiel MTO à la fin du stage"
+                            ]
+                        },
+                        "ko": {
+                            "title": "{{IT 인턴십}} – MTO 인증서",
+                            "province": "미안왈리",
+                            "country": "파키스탄",
+                            "institution": "Maple Leaf Cement Factory",
+                            "text": "Maple Leaf Cement Factory IT부서에서 3개월간 MTO(경영 연수생 책임자) 인턴십을 완료했습니다. 인턴십 동안 기업 수준의 데이터베이스 시스템에 대한 실무 경험을 쌓았습니다. 주요 내용은 다음과 같습니다: ",
+                            "list": [
+                                "SQL을 이용한 데이터베이스 쿼리, 데이터 관리 및 보고서 작성",
+                                "Oracle APEX를 활용한 내부 웹 애플리케이션 개발 실무 경험",
+                                "IT 팀과 협력하여 내부 비즈니스 시스템 지원 및 유지",
+                                "인턴십 성공적 완료 후 공식 MTO 인증서 취득"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "date": {
+                        "year": 2024,
+                        "month": 3
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://www.udemy.com/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-graduation-cap"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{MERN Stack}} Development Course",
+                            "province": "",
+                            "country": "",
+                            "institution": "Udemy",
+                            "text": "Successfully completed a comprehensive MERN Stack Development course on Udemy to sharpen my full-stack development skills. This course provided in-depth, practical knowledge across the entire JavaScript web development ecosystem. Key areas covered: ",
+                            "list": [
+                                "MongoDB – database design, schema modeling, and CRUD operations",
+                                "Express.js – building RESTful APIs and handling server-side logic",
+                                "React.js – building dynamic, component-based user interfaces",
+                                "Node.js – server-side JavaScript and backend architecture",
+                                "Built and deployed real-world full-stack web applications as part of the course"
+                            ]
+                        },
+                        "es": {
+                            "title": "Curso de Desarrollo {{MERN Stack}}",
+                            "province": "",
+                            "country": "",
+                            "institution": "Udemy",
+                            "text": "Completé con éxito un curso completo de desarrollo MERN Stack en Udemy para perfeccionar mis habilidades de desarrollo full-stack. Este curso proporcionó conocimientos prácticos en profundidad en todo el ecosistema de desarrollo web JavaScript. Áreas clave cubiertas: ",
+                            "list": [
+                                "MongoDB – diseño de bases de datos, modelado de esquemas y operaciones CRUD",
+                                "Express.js – construcción de APIs RESTful y gestión de la lógica del servidor",
+                                "React.js – construcción de interfaces de usuario dinámicas basadas en componentes",
+                                "Node.js – JavaScript del lado del servidor y arquitectura backend",
+                                "Construcción y despliegue de aplicaciones web full-stack del mundo real"
+                            ]
+                        },
+                        "fr": {
+                            "title": "Cours de Développement {{MERN Stack}}",
+                            "province": "",
+                            "country": "",
+                            "institution": "Udemy",
+                            "text": "J'ai suivi avec succès un cours complet de développement MERN Stack sur Udemy pour renforcer mes compétences en développement full-stack. Ce cours a fourni des connaissances pratiques approfondies sur l'ensemble de l'écosystème de développement web JavaScript. Domaines clés couverts : ",
+                            "list": [
+                                "MongoDB – conception de bases de données, modélisation de schémas et opérations CRUD",
+                                "Express.js – construction d'APIs RESTful et gestion de la logique côté serveur",
+                                "React.js – construction d'interfaces utilisateur dynamiques basées sur des composants",
+                                "Node.js – JavaScript côté serveur et architecture backend",
+                                "Construction et déploiement d'applications web full-stack réelles"
+                            ]
+                        },
+                        "ko": {
+                            "title": "{{MERN Stack}} 개발 과정",
+                            "province": "",
+                            "country": "",
+                            "institution": "Udemy",
+                            "text": "풀스택 개발 역량을 강화하기 위해 Udemy의 MERN Stack 개발 과정을 성공적으로 완료했습니다. 이 과정은 JavaScript 웹 개발 생태계 전반에 걸쳐 심층적인 실무 지식을 제공했습니다. 주요 학습 내용: ",
+                            "list": [
+                                "MongoDB – 데이터베이스 설계, 스키마 모델링 및 CRUD 작업",
+                                "Express.js – RESTful API 구축 및 서버 측 로직 처리",
+                                "React.js – 동적 컴포넌트 기반 사용자 인터페이스 구축",
+                                "Node.js – 서버 측 JavaScript 및 백엔드 아키텍처",
+                                "실제 풀스택 웹 애플리케이션 구축 및 배포"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

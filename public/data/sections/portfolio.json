@@ -1,0 +1,139 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Portfolio",
+                "title_short_nav": "Portfolio",
+                "title_long_prefix": "Take a look at",
+                "title_long": "My {{Portfolio}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticlePortfolio",
+            "locales": {
+                "en": {
+                    "category_all": "All",
+                    "category_web": "Web",
+                    "category_fullstack": "Full-Stack"
+                }
+            },
+            "settings": {
+                "categorize_by": [
+                    "category_web",
+                    "category_fullstack"
+                ],
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "categoryId": "category_web",
+                    "img": "",
+                    "faIcon": "fa-solid fa-hotel",
+                    "faIconColors": {
+                        "bg": "#0D3B26",
+                        "fill": "#4CAF50"
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://the-wild-oasis.vercel.app/dashboard",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "The Wild Oasis – Hotel Dashboard",
+                            "text": "An internal hotel management <b>SPA</b> built with <b>React</b> and <b>Supabase</b>. Features real-time data, authentication, and a modular, reusable React architecture for managing cabins, bookings, and guests.",
+                            "tags": [
+                                "React",
+                                "Supabase",
+                                "Styled Components",
+                                "SPA"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "categoryId": "category_web",
+                    "img": "",
+                    "faIcon": "fa-solid fa-calendar-check",
+                    "faIconColors": {
+                        "bg": "#1A237E",
+                        "fill": "#90CAF9"
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://www.thewildoasis.co/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "The Wild Oasis – Booking Platform",
+                            "text": "A public full-stack <b>customer booking platform</b> built with <b>Next.js</b> and <b>Supabase</b>. Features secure authentication, protected routes, server actions, and an SEO-optimised, high-performance responsive UI.",
+                            "tags": [
+                                "Next.js",
+                                "Supabase",
+                                "Tailwind CSS",
+                                "Server Actions"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "categoryId": "category_fullstack",
+                    "img": "",
+                    "faIcon": "fa-solid fa-map-location-dot",
+                    "faIconColors": {
+                        "bg": "#1B0000",
+                        "fill": "#FF6B6B"
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://natours.dev/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Natours App",
+                            "text": "A full-featured <b>tour booking platform</b> built with the <b>MERN stack</b>. Includes JWT authentication, secure role-based API access, advanced MongoDB aggregation pipelines, and geospatial tour queries.",
+                            "tags": [
+                                "MongoDB",
+                                "Express",
+                                "React",
+                                "Node.js",
+                                "JWT",
+                                "REST APIs"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

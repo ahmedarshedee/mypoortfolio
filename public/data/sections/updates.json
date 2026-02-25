@@ -1,0 +1,369 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Life recently",
+                "title_short_nav": "Updates",
+                "title_long_prefix": "Take a look at my",
+                "title_long": "Recent {{Updates}}"
+            },
+            "es": {
+                "title_short": "Vida Reciente",
+                "title_short_nav": "Actualizaciones",
+                "title_long_prefix": "Consulta mis",
+                "title_long": "Actualizaciones {{Recientes}}"
+            },
+            "fr": {
+                "title_short": "Vie Récente",
+                "title_short_nav": "Mises à Jour",
+                "title_long_prefix": "Découvrez mes",
+                "title_long": "Dernières {{Mises à Jour}}"
+            },
+            "ko": {
+                "title_short": "최근의 삶",
+                "title_short_nav": "업데이트",
+                "title_long_prefix": "내 최근",
+                "title_long": "{{업데이트}}를 확인해 보세요"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleFacts",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": null,
+                    "faIcon": "fa-solid fa-tablet-screen-button",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "03",
+                            "text": "Apps Published"
+                        },
+                        "es": {
+                            "text": "Aplicaciones Publicadas"
+                        },
+                        "fr": {
+                            "text": "Applications Publiées"
+                        },
+                        "ko": {
+                            "text": "출시된 앱"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": null,
+                    "faIcon": "fa-solid fa-star",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "100+",
+                            "text": "Stars on GitHub"
+                        },
+                        "es": {
+                            "text": "Estrellas en GitHub"
+                        },
+                        "fr": {
+                            "text": "Étoiles sur GitHub"
+                        },
+                        "ko": {
+                            "text": "GitHub의 별"
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": null,
+                    "faIcon": "fa-solid fa-globe",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "12",
+                            "text": "Countries visited"
+                        },
+                        "es": {
+                            "text": "Países Visitados"
+                        },
+                        "fr": {
+                            "text": "Pays Visités"
+                        },
+                        "ko": {
+                            "text": "방문한 국가"
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": null,
+                    "faIcon": "fa-solid fa-diagram-project",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "07",
+                            "text": "Open-source projects"
+                        },
+                        "es": {
+                            "text": "Proyectos de Código Abierto"
+                        },
+                        "fr": {
+                            "text": "Projets Open-source"
+                        },
+                        "ko": {
+                            "text": "오픈 소스 프로젝트"
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "img": null,
+                    "faIcon": "fa-solid fa-coffee",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "20,000",
+                            "text": "Coffees consumed"
+                        },
+                        "es": {
+                            "text": "Cafés Consumidos"
+                        },
+                        "fr": {
+                            "text": "Cafés Consommés"
+                        },
+                        "ko": {
+                            "text": "소비된 커피"
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "img": null,
+                    "faIcon": "fa-solid fa-laptop-code",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "1,000,000+",
+                            "text": "Lines of code"
+                        },
+                        "es": {
+                            "text": "Líneas de código"
+                        },
+                        "fr": {
+                            "text": "Lignes de code"
+                        },
+                        "ko": {
+                            "text": "코드 라인 수"
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "img": null,
+                    "faIcon": "fa-solid fa-heart",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Infinite",
+                            "text": "Passion for learning"
+                        },
+                        "es": {
+                            "title": "Infinita",
+                            "text": "Pasión por Aprender"
+                        },
+                        "fr": {
+                            "title": "Infinie",
+                            "text": "Passion d'apprendre"
+                        },
+                        "ko": {
+                            "title": "무한대",
+                            "text": "배움에 대한 열정"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleThread",
+            "locales": {
+                "en": {
+                    "title": "Quick {{Facts}}"
+                },
+                "es": {
+                    "title": "Feed de {{Noticias}}"
+                },
+                "fr": {
+                    "title": "Fil d'{{Actualités}}"
+                },
+                "ko": {
+                    "title": "{{뉴스}} 피드"
+                }
+            },
+            "settings": {
+                "max_rows_collapse_threshold": 3,
+                "order_items_by": "dateStart",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "date": {
+                        "year": 2024,
+                        "month": 6
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://the-wild-oasis.vercel.app/dashboard",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Built {{The Wild Oasis}} – Hotel Dashboard",
+                            "province": "",
+                            "country": "Pakistan",
+                            "institution": "",
+                            "text": "Developed an internal hotel management SPA using React and Supabase. Key highlights:",
+                            "list": [
+                                "Real-time data management for cabins, bookings, and guests",
+                                "Secure authentication and role-based access control",
+                                "Modular and reusable React component architecture",
+                                "Deployed live on Vercel"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "date": {
+                        "year": 2024,
+                        "month": 9
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://www.thewildoasis.co/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Launched {{The Wild Oasis}} – Booking Platform",
+                            "province": "",
+                            "country": "Pakistan",
+                            "institution": "",
+                            "text": "Built a full-stack public customer booking platform with Next.js and Supabase. Highlights include:",
+                            "list": [
+                                "Secure authentication with protected routes and server actions",
+                                "SEO-optimised, high-performance responsive UI",
+                                "End-to-end booking flow with Supabase backend",
+                                "Tailwind CSS for a polished, modern design"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "date": {
+                        "year": 2025,
+                        "month": 1
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://natours.dev/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "16:9",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Deployed the {{Natours App}}",
+                            "province": "",
+                            "country": "Pakistan",
+                            "institution": "",
+                            "text": "Completed and deployed Natours — a full-featured tour booking platform built on the MERN stack. Key features:",
+                            "list": [
+                                "JWT-based authentication and secure role-based API access",
+                                "Advanced MongoDB aggregation pipelines and geospatial queries",
+                                "Stripe payment integration for tour bookings",
+                                "RESTful API with Express and Node.js backend"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "date": {
+                        "year": 2025,
+                        "month": 5
+                    },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "MTO Internship at {{Maple Leaf Cement}}",
+                            "province": "",
+                            "country": "Pakistan",
+                            "institution": "Maple Leaf Cement Factory",
+                            "text": "Completed a Management Trainee Officer (MTO) internship at Maple Leaf Cement Company. During this experience I:",
+                            "list": [
+                                "Gained hands-on exposure to industrial operations and plant management",
+                                "Worked across departments including production, quality control, and logistics",
+                                "Developed understanding of large-scale manufacturing workflows and systems",
+                                "Collaborated with cross-functional teams on process improvement initiatives"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

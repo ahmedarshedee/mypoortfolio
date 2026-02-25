@@ -1,0 +1,574 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Skills",
+                "title_short_nav": "Skills",
+                "title_long_prefix": "Explore",
+                "title_long": "My {{Skill Set}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleCards",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-solid fa-layer-group",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "link": {
+                        "href": "",
+                        "tooltipString": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Full-Stack}} Development",
+                            "text": "End-to-end web development using the MERN stack and Next.js."
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": "",
+                    "faIcon": "fa-solid fa-database",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "link": {
+                        "href": "",
+                        "tooltipString": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Database}} Management",
+                            "text": "Experienced with MongoDB, PostgreSQL, MySQL, Supabase, and Firebase."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": "",
+                    "faIcon": "fa-solid fa-window-restore",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "link": {
+                        "href": "",
+                        "tooltipString": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{REST}} API Design",
+                            "text": "Building secure, scalable RESTful APIs with Node.js and Express."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": "",
+                    "faIcon": "fa-solid fa-mobile-screen-button",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "link": {
+                        "href": "",
+                        "tooltipString": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Responsive}} UI",
+                            "text": "Crafting user-friendly, mobile-first interfaces with Tailwind CSS and Styled Components."
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "img": "",
+                    "faIcon": "fa-solid fa-users",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "link": {
+                        "href": "",
+                        "tooltipString": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Agile}} Teamwork",
+                            "text": "Collaborating effectively using Git/GitHub workflows in agile environments."
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleSkills",
+            "locales": {
+                "en": {
+                    "title": "Frontend Stack"
+                }
+            },
+            "settings": {
+                "max_items_per_row": 3,
+                "max_rows_collapse_threshold": 6,
+                "order_items_by": "percentage",
+                "order_items_sort": "desc",
+                "round_icons": false
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-brands fa-html5",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#E34F26"
+                    },
+                    "date": {
+                        "year": 2022,
+                        "month": 2
+                    },
+                    "percentage": 95,
+                    "locales": {
+                        "en": {
+                            "title": "HTML5",
+                            "text": "Proficient in semantic HTML5 for building well-structured web pages.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": "",
+                    "faIcon": "fa-brands fa-css3-alt",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#1572B6"
+                    },
+                    "date": {
+                        "year": 2022,
+                        "month": 2
+                    },
+                    "percentage": 90,
+                    "locales": {
+                        "en": {
+                            "title": "CSS3",
+                            "text": "Creating responsive, visually polished designs with CSS3.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": "",
+                    "faIcon": "fa-brands fa-js",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#F7DF1E",
+                        "fillLight": "#a69617"
+                    },
+                    "date": {
+                        "year": 2022,
+                        "month": 6
+                    },
+                    "percentage": 90,
+                    "locales": {
+                        "en": {
+                            "title": "JavaScript ES6+",
+                            "text": "Strong command of modern JavaScript for dynamic, interactive applications.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": "",
+                    "faIcon": "fa-brands fa-react",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#61DAFB",
+                        "fillLight": "#317385"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 1
+                    },
+                    "percentage": 90,
+                    "locales": {
+                        "en": {
+                            "title": "React.js",
+                            "text": "Building modular, reusable component-based UIs with React and hooks.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "img": "",
+                    "faIcon": "fa-solid fa-n",
+                    "faIconColors": {
+                        "bg": "#000000",
+                        "fill": "#FFFFFF"
+                    },
+                    "date": {
+                        "year": 2024,
+                        "month": 1
+                    },
+                    "percentage": 85,
+                    "locales": {
+                        "en": {
+                            "title": "Next.js",
+                            "text": "Developing full-stack applications with server-side rendering and server actions.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "img": "",
+                    "faIcon": "fa-solid fa-wind",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#38BDF8"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 6
+                    },
+                    "percentage": 85,
+                    "locales": {
+                        "en": {
+                            "title": "Tailwind CSS",
+                            "text": "Rapidly building responsive, utility-first UIs with Tailwind CSS.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "img": "",
+                    "faIcon": "fa-solid fa-store",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#764ABC"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 8
+                    },
+                    "percentage": 75,
+                    "locales": {
+                        "en": {
+                            "title": "Redux",
+                            "text": "Managing global application state with Redux and Redux Toolkit.",
+                            "level": ""
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "component": "ArticleSkills",
+            "locales": {
+                "en": {
+                    "title": "Backend & Databases"
+                }
+            },
+            "settings": {
+                "max_items_per_row": 3,
+                "max_rows_collapse_threshold": 6,
+                "order_items_by": "percentage",
+                "order_items_sort": "desc",
+                "round_icons": false
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-brands fa-node-js",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#339933"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 3
+                    },
+                    "percentage": 90,
+                    "locales": {
+                        "en": {
+                            "title": "Node.js",
+                            "text": "Building scalable server-side applications and APIs with Node.js.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": "",
+                    "faIcon": "fa-solid fa-server",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#47A248"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 3
+                    },
+                    "percentage": 85,
+                    "locales": {
+                        "en": {
+                            "title": "Express.js",
+                            "text": "Designing and building RESTful APIs and middleware with Express.js.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": "",
+                    "faIcon": "fa-solid fa-leaf",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#47A248"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 5
+                    },
+                    "percentage": 85,
+                    "locales": {
+                        "en": {
+                            "title": "MongoDB",
+                            "text": "Working with MongoDB and Mongoose for flexible NoSQL data modelling.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": "",
+                    "faIcon": "fa-solid fa-database",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#336791"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 9
+                    },
+                    "percentage": 80,
+                    "locales": {
+                        "en": {
+                            "title": "PostgreSQL",
+                            "text": "Designing relational schemas and writing complex queries in PostgreSQL.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "img": "",
+                    "faIcon": "fa-solid fa-database",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#4479A1"
+                    },
+                    "date": {
+                        "year": 2022,
+                        "month": 9
+                    },
+                    "percentage": 80,
+                    "locales": {
+                        "en": {
+                            "title": "MySQL",
+                            "text": "Managing and optimising relational databases with MySQL.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "img": "",
+                    "faIcon": "fa-solid fa-bolt",
+                    "faIconColors": {
+                        "bg": "#1C1C1C",
+                        "fill": "#3ECF8E"
+                    },
+                    "date": {
+                        "year": 2024,
+                        "month": 1
+                    },
+                    "percentage": 80,
+                    "locales": {
+                        "en": {
+                            "title": "Supabase",
+                            "text": "Using Supabase for real-time databases, authentication, and storage.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "img": "",
+                    "faIcon": "fa-solid fa-fire",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#FFCA28"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 6
+                    },
+                    "percentage": 70,
+                    "locales": {
+                        "en": {
+                            "title": "Firebase",
+                            "text": "Integrating Firebase for authentication, Firestore, and hosting.",
+                            "level": ""
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "component": "ArticleSkills",
+            "locales": {
+                "en": {
+                    "title": "Tools & Workflow"
+                }
+            },
+            "settings": {
+                "max_items_per_row": 3,
+                "max_rows_collapse_threshold": 4,
+                "order_items_by": "percentage",
+                "order_items_sort": "desc",
+                "round_icons": false
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-brands fa-git",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#F05032"
+                    },
+                    "date": {
+                        "year": 2022,
+                        "month": 6
+                    },
+                    "percentage": 90,
+                    "locales": {
+                        "en": {
+                            "title": "Git & GitHub",
+                            "text": "Version control, branching strategies, and collaborative workflows.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": "",
+                    "faIcon": "fa-solid fa-vial",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#FF6C37"
+                    },
+                    "date": {
+                        "year": 2023,
+                        "month": 4
+                    },
+                    "percentage": 85,
+                    "locales": {
+                        "en": {
+                            "title": "Postman",
+                            "text": "API testing, documentation, and environment management with Postman.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": "",
+                    "faIcon": "fa-solid fa-code",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#007ACC"
+                    },
+                    "date": {
+                        "year": 2022,
+                        "month": 2
+                    },
+                    "percentage": 95,
+                    "locales": {
+                        "en": {
+                            "title": "VS Code",
+                            "text": "Primary development environment with advanced extensions and debugging.",
+                            "level": ""
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": "",
+                    "faIcon": "fa-solid fa-terminal",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "#90EE90"
+                    },
+                    "date": {
+                        "year": 2022,
+                        "month": 2
+                    },
+                    "percentage": 80,
+                    "locales": {
+                        "en": {
+                            "title": "CLI / Terminal",
+                            "text": "Comfortable navigating, scripting, and automating tasks via the command line.",
+                            "level": ""
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Experience",
+                "title_short_nav": "Experience",
+                "title_long_prefix": "Summary of my",
+                "title_long": "{{Work}} Experience"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "dateStart",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-solid fa-flask",
+                    "faIconColors": {
+                        "bg": "#1a1a2e",
+                        "fill": "#4FC3F7"
+                    },
+                    "dateStart": {
+                        "year": 2025,
+                        "month": 5
+                    },
+                    "dateEnd": {
+                        "year": 2025,
+                        "month": 7
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Web Developer {{Intern}}",
+                            "province": "",
+                            "country": "Pakistan",
+                            "institution": "CodeLab",
+                            "text": "Developed and maintained full-stack features as part of an intensive internship, focusing on:",
+                            "list": [
+                                "Building responsive and reusable React components",
+                                "Integrating RESTful APIs and optimizing backend routes with Node.js & Express",
+                                "Collaborating with the team using Git and GitHub in an agile workflow",
+                                "Developing full-stack features using the MERN stack"
+                            ],
+                            "tags": [
+                                "React",
+                                "Node.js",
+                                "Express",
+                                "MongoDB",
+                                "REST APIs",
+                                "Git"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": "",
+                    "faIcon": "fa-brands fa-upwork",
+                    "faIconColors": {
+                        "bg": "#14a800",
+                        "fill": "#FFFFFF"
+                    },
+                    "dateStart": {
+                        "year": 2026,
+                        "month": 1
+                    },
+                    "dateEnd": {
+                        "now": true
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Freelance {{Full-Stack}} Developer",
+                            "province": "",
+                            "country": "Remote",
+                            "institution": "Upwork",
+                            "text": "Delivering end-to-end web solutions for international clients, with focus on:",
+                            "list": [
+                                "Building responsive, user-friendly web applications",
+                                "Developing scalable full-stack solutions using React, Node.js, Express, and MongoDB",
+                                "Managing projects end-to-end from requirements gathering to deployment",
+                                "Maintaining clear client communication throughout project lifecycle"
+                            ],
+                            "tags": [
+                                "React",
+                                "Next.js",
+                                "Node.js",
+                                "MongoDB",
+                                "Tailwind CSS",
+                                "Supabase"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

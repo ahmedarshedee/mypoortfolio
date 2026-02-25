@@ -1,0 +1,24 @@
+{
+    "name": "Ahmed Arshad",
+
+    "profilePictureUrl": "images/pictures/profile-picture.jpg",
+    "resumePdfUrl": "",
+
+    "statusCircleVisible": true,
+    "statusCircleVariant": "available",
+    "statusCircleHoverMessage": "status_message_available_for_freelance",
+
+    "locales": {
+        "en": {
+            "localized_name": "Ahmed Arshad",
+            "localized_name_stylized": " [[Ahmed {{Arshad}}]]",
+            "status_message_available_for_freelance": "Available for freelance!",
+            "roles": [
+                "Full-Stack Developer",
+                "MERN Stack Developer",
+                "React Developer",
+                "Next.js Developer"
+            ]
+        }
+    }
+}
