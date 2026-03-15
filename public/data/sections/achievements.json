@@ -52,15 +52,15 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "",
-                    "faIcon": "fa-solid fa-industry",
+                    "img": "/images/pictures/mapleleaf.jpg",
+                    "faIcon": "",
                     "faIconColors": {
                         "bg": "#2E7D32",
                         "fill": "#EEE"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 6
+                        "year": 2026,
+                        "month": 2
                     },
                     "link": {
                         "href": "https://www.mapleleafcement.com/",
@@ -87,8 +87,8 @@
                 },
                 {
                     "id": 2,
-                    "img": "",
-                    "faIcon": "fa-brands fa-node-js",
+                    "img": "/images/pictures/udemy.jpg",
+                    "faIcon": "",
                     "faIconColors": {
                         "bg": "#764ABC",
                         "fill": "#EEE"
@@ -148,8 +148,8 @@
                 {
                     "id": 1,
                     "date": {
-                        "year": 2023,
-                        "month": 6
+                        "year": 2026,
+                        "month": 2
                     },
                     "preview": {
                         "links": [

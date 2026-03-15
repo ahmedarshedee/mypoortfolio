@@ -21,8 +21,8 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "",
-                    "faIcon": "fa-solid fa-flask",
+                    "img": "/images/pictures/codelab logo.jpg",
+                    "faIcon": "",
                     "faIconColors": {
                         "bg": "#1a1a2e",
                         "fill": "#4FC3F7"

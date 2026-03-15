@@ -1,9 +1,9 @@
-import React, {useEffect, useState} from 'react'
+import React, { useEffect, useState } from 'react'
 import Layout from "/src/components/layout/Layout.jsx"
-import {useData} from "/src/providers/DataProvider.jsx"
-import {useLanguage} from "/src/providers/LanguageProvider.jsx"
-import {useLocation} from "/src/providers/LocationProvider.jsx"
-import {useNavigation} from "/src/providers/NavigationProvider.jsx"
+import { useData } from "/src/providers/DataProvider.jsx"
+import { useLanguage } from "/src/providers/LanguageProvider.jsx"
+import { useLocation } from "/src/providers/LocationProvider.jsx"
+import { useNavigation } from "/src/providers/NavigationProvider.jsx"
 import LayoutNavigation from "/src/components/layout/LayoutNavigation.jsx"
 import LayoutImageCache from "/src/components/layout/LayoutImageCache.jsx"
 import LayoutSlideshow from "/src/components/layout/LayoutSlideshow.jsx"
@@ -14,7 +14,7 @@ function Portfolio() {
     const location = useLocation()
     const navigation = useNavigation()
 
-    if(!data || !language || !location || !navigation) {
+    if (!data || !language || !location || !navigation) {
         window.location.reload()
         return
     }
@@ -32,17 +32,17 @@ function Portfolio() {
 
     return (
         <Layout id={"react-portfolio"}
-                backgroundStyle={backgroundStyle}>
+            backgroundStyle={backgroundStyle}>
             <LayoutImageCache profile={profile}
-                              settings={settings}
-                              sections={sections}/>
+                settings={settings}
+                sections={sections} />
 
             <LayoutNavigation profile={profile}
-                              sectionLinks={sectionLinks}
-                              categoryLinks={categoryLinks}>
+                sectionLinks={sectionLinks}
+                categoryLinks={categoryLinks}>
                 <LayoutSlideshow sections={sections}
-                                 currentSection={currentSection}
-                                 previousSection={previousSection}/>
+                    currentSection={currentSection}
+                    previousSection={previousSection} />
             </LayoutNavigation>
         </Layout>
     )

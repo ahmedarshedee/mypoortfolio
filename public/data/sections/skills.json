@@ -149,7 +149,7 @@
                 "max_rows_collapse_threshold": 6,
                 "order_items_by": "percentage",
                 "order_items_sort": "desc",
-                "round_icons": false
+                "round_icons": true
             },
             "items": [
                 {
@@ -161,8 +161,8 @@
                         "fill": "#E34F26"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 2
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 95,
                     "locales": {
@@ -182,8 +182,8 @@
                         "fill": "#1572B6"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 2
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 90,
                     "locales": {
@@ -204,8 +204,8 @@
                         "fillLight": "#a69617"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 6
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 90,
                     "locales": {
@@ -226,8 +226,8 @@
                         "fillLight": "#317385"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 1
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 90,
                     "locales": {
@@ -247,8 +247,8 @@
                         "fill": "#FFFFFF"
                     },
                     "date": {
-                        "year": 2024,
-                        "month": 1
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 85,
                     "locales": {
@@ -268,8 +268,8 @@
                         "fill": "#38BDF8"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 6
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 85,
                     "locales": {
@@ -289,8 +289,8 @@
                         "fill": "#764ABC"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 8
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 75,
                     "locales": {
@@ -316,7 +316,7 @@
                 "max_rows_collapse_threshold": 6,
                 "order_items_by": "percentage",
                 "order_items_sort": "desc",
-                "round_icons": false
+                "round_icons": true
             },
             "items": [
                 {
@@ -328,8 +328,8 @@
                         "fill": "#339933"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 3
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 90,
                     "locales": {
@@ -349,8 +349,8 @@
                         "fill": "#47A248"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 3
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 85,
                     "locales": {
@@ -370,8 +370,8 @@
                         "fill": "#47A248"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 5
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 85,
                     "locales": {
@@ -391,8 +391,8 @@
                         "fill": "#336791"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 9
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 80,
                     "locales": {
@@ -412,8 +412,8 @@
                         "fill": "#4479A1"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 9
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 80,
                     "locales": {
@@ -433,8 +433,8 @@
                         "fill": "#3ECF8E"
                     },
                     "date": {
-                        "year": 2024,
-                        "month": 1
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 80,
                     "locales": {
@@ -454,8 +454,8 @@
                         "fill": "#FFCA28"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 6
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 70,
                     "locales": {
@@ -481,7 +481,7 @@
                 "max_rows_collapse_threshold": 4,
                 "order_items_by": "percentage",
                 "order_items_sort": "desc",
-                "round_icons": false
+                "round_icons": true
             },
             "items": [
                 {
@@ -493,8 +493,8 @@
                         "fill": "#F05032"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 6
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 90,
                     "locales": {
@@ -514,8 +514,8 @@
                         "fill": "#FF6C37"
                     },
                     "date": {
-                        "year": 2023,
-                        "month": 4
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 85,
                     "locales": {
@@ -535,8 +535,8 @@
                         "fill": "#007ACC"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 2
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 95,
                     "locales": {
@@ -556,8 +556,8 @@
                         "fill": "#90EE90"
                     },
                     "date": {
-                        "year": 2022,
-                        "month": 2
+                        "year": null,
+                        "month": null
                     },
                     "percentage": 80,
                     "locales": {

@@ -71,7 +71,7 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "100+",
+                            "title": "10+",
                             "text": "Stars on GitHub"
                         },
                         "es": {
@@ -95,7 +95,7 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "12",
+                            "title": "2",
                             "text": "Countries visited"
                         },
                         "es": {
@@ -338,8 +338,8 @@
                 {
                     "id": 4,
                     "date": {
-                        "year": 2025,
-                        "month": 5
+                        "year": 2026,
+                        "month": 2
                     },
                     "preview": {
                         "links": [],

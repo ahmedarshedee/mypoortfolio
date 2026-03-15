@@ -32,7 +32,7 @@
                 {
                     "id": 1,
                     "categoryId": "category_web",
-                    "img": "",
+                    "img": "/images/pictures/hotel_dashboard.png",
                     "faIcon": "fa-solid fa-hotel",
                     "faIconColors": {
                         "bg": "#0D3B26",
@@ -66,7 +66,7 @@
                 {
                     "id": 2,
                     "categoryId": "category_web",
-                    "img": "",
+                    "img": "/images/pictures/hotel_booking.png",
                     "faIcon": "fa-solid fa-calendar-check",
                     "faIconColors": {
                         "bg": "#1A237E",
@@ -100,7 +100,7 @@
                 {
                     "id": 3,
                     "categoryId": "category_fullstack",
-                    "img": "",
+                    "img": "/images/pictures/natours.png",
                     "faIcon": "fa-solid fa-map-location-dot",
                     "faIconColors": {
                         "bg": "#1B0000",

@@ -14,9 +14,9 @@
             "id": 1,
             "component": "ArticleContactForm",
             "settings": {
-                "email_js_public_key": "tzObcsmOwHvPy6Rhp",
-                "email_js_service_id": "service_4h8g7vb",
-                "email_js_template_id": "template_react"
+                "email_js_public_key": "1MswJs9GyPPnBDjoa",
+                "email_js_service_id": "service_c3vtfe8",
+                "email_js_template_id": "template_12yykxd"
             },
             "locales": {
                 "en": {

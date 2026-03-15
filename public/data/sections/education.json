@@ -21,8 +21,8 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "",
-                    "faIcon": "fa-solid fa-school",
+                    "img": "/images/pictures/timeline-place-superior-college.jpg",
+                    "faIcon": "",
                     "faIconColors": {
                         "bg": "#1565C0",
                         "fill": "#FFFFFF"
@@ -53,8 +53,8 @@
                 },
                 {
                     "id": 2,
-                    "img": "",
-                    "faIcon": "fa-solid fa-graduation-cap",
+                    "img": "/images/pictures/IUB-logo.jpg",
+                    "faIcon": "",
                     "faIconColors": {
                         "bg": "#4A148C",
                         "fill": "#FFFFFF"
